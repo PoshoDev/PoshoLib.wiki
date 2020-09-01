@@ -42,4 +42,4 @@ The code above will set the variable "saved_day" to 5.
 
 ### Map
 
-[PoshoLib]() / [Posho_Dates]() / weekday_get_int
+[PoshoLib](https://github.com/PoshoDev/PoshoLib/wiki) / [Posho_Dates](https://github.com/PoshoDev/PoshoLib/wiki/Posho_Dates) / weekday_get_int

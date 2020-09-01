@@ -12,6 +12,8 @@ Turns a string into a day of the week's index.
 | --------- | ------------------------------------------ |
 | str       | The string to convert (must be lowercase). |
 
+**Returns:** Real
+
 
 
 Acceptable strings:
@@ -35,3 +37,9 @@ saved_day = weekday_get_int("friday");
 ```
 
 The code above will set the variable "saved_day" to 5.
+
+
+
+### Map
+
+[PoshoLib]() / [Posho_Dates]() / weekday_get_int
